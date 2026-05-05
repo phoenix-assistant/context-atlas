@@ -1,0 +1,7 @@
+name: gemini-default
+family: gemini
+primacy_strength: 0.80
+recency_strength: 0.82
+middle_floor: 0.55
+primacy_decay_rate: 2.0
+recency_rise_rate: 2.0

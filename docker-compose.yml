@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  context-atlas:
+    build: .
+    volumes:
+      - ./examples:/data
+    entrypoint: ["context-atlas"]
+    command: ["analyze", "/data/code-review-context.txt", "--model", "claude", "--format", "json"]

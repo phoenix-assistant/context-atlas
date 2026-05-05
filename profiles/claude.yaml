@@ -1,0 +1,7 @@
+name: claude-default
+family: claude
+primacy_strength: 0.92
+recency_strength: 0.88
+middle_floor: 0.35
+primacy_decay_rate: 3.0
+recency_rise_rate: 2.5

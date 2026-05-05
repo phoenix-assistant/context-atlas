@@ -1,0 +1,20 @@
+[package]
+name = "context-atlas"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "CLI for Context Atlas — structural context optimizer for LLMs"
+
+[[bin]]
+name = "context-atlas"
+path = "src/main.rs"
+
+[dependencies]
+context-atlas-core = { path = "../core" }
+clap = { version = "4", features = ["derive"] }
+serde = { workspace = true }
+serde_json = { workspace = true }
+serde_yaml = { workspace = true }
+anyhow = { workspace = true }
+colored = "2"

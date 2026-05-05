@@ -1,0 +1,37 @@
+You are a research assistant helping analyze technical documents. Use the retrieved context below to answer the user's question accurately.
+
+## Retrieved Documents
+
+### [Doc 1] Attention Is All You Need (Vaswani et al., 2017)
+The Transformer architecture relies entirely on self-attention mechanisms, dispensing with recurrence and convolutions. The model uses multi-head attention to jointly attend to information from different representation subspaces. The encoder consists of 6 identical layers, each with multi-head self-attention and position-wise feed-forward networks.
+
+### [Doc 2] BERT: Pre-training of Deep Bidirectional Transformers (Devlin et al., 2019)
+BERT is designed to pre-train deep bidirectional representations from unlabeled text by jointly conditioning on both left and right context. The model uses masked language modeling (MLM) where 15% of tokens are randomly masked during training.
+
+### [Doc 3] Scaling Laws for Neural Language Models (Kaplan et al., 2020)
+Performance of language models scales as a power law with model size, dataset size, and compute budget. Larger models are significantly more sample-efficient. The optimal compute budget allocation suggests training larger models on less data.
+
+### [Doc 4] GPT-3: Language Models are Few-Shot Learners (Brown et al., 2020)
+GPT-3 demonstrates that scaling language models to 175B parameters enables strong few-shot performance. The model achieves competitive results on many NLP benchmarks without fine-tuning. In-context learning emerges as a capability at scale.
+
+### [Doc 5] Attention Is All You Need (Vaswani et al., 2017) — Section 3.2
+Multi-head attention allows the model to jointly attend to information from different representation subspaces at different positions. With a single attention head, averaging inhibits this. The authors use h=8 parallel attention heads.
+
+### [Doc 6] Constitutional AI (Bai et al., 2022)
+Constitutional AI trains models using a set of principles (a "constitution") to be helpful, harmless, and honest. The approach uses AI feedback rather than human feedback for the harmlessness component, reducing the need for human red-teaming.
+
+### [Doc 7] Scaling Laws for Neural Language Models (Kaplan et al., 2020) — Compute Efficiency
+For a fixed compute budget C, the optimal model size N and dataset size D scale as power laws of C. Specifically, N ∝ C^0.73 and D ∝ C^0.27, suggesting most additional compute should go to larger models rather than more data.
+
+### [Doc 8] Chain-of-Thought Prompting (Wei et al., 2022)
+Chain-of-thought prompting enables complex reasoning in large language models by providing exemplars with intermediate reasoning steps. This technique is particularly effective for arithmetic, commonsense, and symbolic reasoning tasks.
+
+## Metadata
+- Retrieval method: Dense passage retrieval (DPR)
+- Top-k: 8
+- Similarity threshold: 0.72
+- Note: Documents 1 & 5 are from the same paper. Documents 3 & 7 are from the same paper.
+
+## User Question
+
+What are the key scaling laws findings and how do they relate to the Transformer architecture?

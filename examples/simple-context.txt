@@ -1,0 +1,19 @@
+You are a helpful assistant. Answer the user's question based on the following context.
+
+## Context
+
+The company was founded in 2019 by Jane Smith and John Doe. They started with a simple idea: make developer tools that actually work. The headquarters is in San Francisco, California.
+
+Their first product was a CLI tool for managing cloud infrastructure. It gained 5,000 stars on GitHub within the first year. The tool supports AWS, GCP, and Azure.
+
+Key features include:
+- Infrastructure as code
+- Multi-cloud support
+- Real-time drift detection
+- Automated rollback
+
+The team grew to 45 people by 2023. They raised a Series A of $12M from Sequoia Capital.
+
+## User Question
+
+When was the company founded and who are the founders?

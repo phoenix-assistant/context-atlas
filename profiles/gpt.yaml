@@ -1,0 +1,7 @@
+name: gpt-default
+family: gpt
+primacy_strength: 0.78
+recency_strength: 0.95
+middle_floor: 0.40
+primacy_decay_rate: 2.5
+recency_rise_rate: 3.5

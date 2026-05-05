@@ -1,0 +1,7 @@
+name: llama-default
+family: llama
+primacy_strength: 0.95
+recency_strength: 0.65
+middle_floor: 0.30
+primacy_decay_rate: 3.5
+recency_rise_rate: 1.5
